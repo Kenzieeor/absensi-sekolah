@@ -17,7 +17,8 @@
       }
     ],
     "win": {
-      "target": "nsis"
+      "target": "nsis",
+      "artifactName": "Absensi-Sekolah-Setup-${version}.${ext}"
     },
     "files": [
       "electron/**/*",
