@@ -1,0 +1,13 @@
+# modules
+node_modules
+package-lock.json
+
+dist/
+out/
+
+# environment
+.env
+backend/.env
+frontend/.env
+
+

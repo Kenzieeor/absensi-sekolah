@@ -1,0 +1,47 @@
+{
+  "name": "absensi-sekolah",
+  "version": "1.0.0",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "npm run build --prefix backend && npm run build --prefix frontend && electron-builder --win"
+  },
+  "build": {
+    "appId": "id.sch.absensi.desktop",
+    "productName": "Absensi Sekolah",
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "username-github-anda",
+        "repo": "nama-repo-anda"
+      }
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "files": [
+      "electron/**/*",
+      "backend/dist/**/*",
+      "backend/node_modules/**/*",
+      "backend/package.json",
+      "frontend/dist/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "backend/.env",
+        "to": ".env"
+      }
+    ]
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "electron-updater": "^6.8.11"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "allowScripts": {
+    "electron-winstaller@5.4.0": true
+  }
+}
