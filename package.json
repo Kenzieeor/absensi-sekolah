@@ -1,6 +1,6 @@
 {
   "name": "absensi-sekolah",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "main": "electron/main.js",
   "scripts": {
     "start": "electron .",
@@ -12,8 +12,8 @@
     "publish": [
       {
         "provider": "github",
-        "owner": "username-github-anda",
-        "repo": "nama-repo-anda"
+        "owner": "Kenzieeor",
+        "repo": "absensi-sekolah"
       }
     ],
     "win": {
